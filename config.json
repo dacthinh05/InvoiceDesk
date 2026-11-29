@@ -1,7 +1,7 @@
 {
-  "app_version": "4.8.6",
-  "latest_version": "4.8.6",
-  "release_notes": "- ⚡ **Không tải chi tiết ngầm nữa:** App không còn tự tải chi tiết hóa đơn ở nền sau khi Đồng bộ hay Quét, nên màn hình không còn giật. Chi tiết chỉ được tải khi bạn bấm Tải chi tiết hoặc xuất Excel Chi tiết. Công tắc \"Tải chi tiết ngầm sau khi quét\" trong menu Tiện ích đã được bỏ.",
+  "app_version": "4.8.7",
+  "latest_version": "4.8.7",
+  "release_notes": "- 📄 **File cho trợ lý AI có chi tiết dòng hàng:** Chi tiết mở ở cửa sổ Chi Tiết được lưu lại và ghi vào ban-ra.json, mua-vao.json (tên hàng, đơn vị tính, số lượng, đơn giá, thành tiền). Hóa đơn chưa có chi tiết được đánh dấu rõ trong file kèm cách tải, để AI không tự đoán mặt hàng.\n- 🔍 **Nút \"Tải chi tiết còn thiếu\":** Trong menu Xuất, mục Gửi cho trợ lý AI. Chỉ tải khi bạn bấm, cho công ty đang đăng nhập, có tiến độ và nút Dừng, tự dừng khi Cổng Thuế hạn chế truy cập, xong thì ghi lại file cho AI.\n- 📄 **Hiện tên người mua cho hóa đơn máy tính tiền:** Cột Khách hàng, Excel bảng kê và bản thể hiện hóa đơn hiện đúng tên người mua mà Cổng Thuế gửi; hóa đơn không có tên lẫn MST ghi \"Bán cho người tiêu dùng\".\n- 🎯 **Hộp đăng nhập không tự đóng khi bấm ra ngoài:** Chỉ đóng khi bấm X, nút Đóng hoặc phím Esc.\n- 🔧 **Tháng đang chạy không còn báo \"Quét dở\" sai:** Khi chỉ thiếu các ngày phát sinh sau lần quét, bộ chọn kỳ hiện \"Sẽ hỏi lại\" thay cho chấm cam.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
