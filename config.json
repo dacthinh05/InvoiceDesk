@@ -1,0 +1,14 @@
+{
+  "app_version": "4.8.8",
+  "latest_version": "4.8.8",
+  "release_notes": "- 🔧 **Tháng đang chạy hết báo \"Quét dở\" sau một đêm:** Kỳ chọn sẵn (tháng, quý, 6 tháng, cả năm) mà còn dừng ở ngày hôm trước thì khi bấm Đồng bộ, Đến ngày tự chuyển sang hôm nay (hoặc ngày cuối kỳ nếu kỳ đã hết). Kỳ bạn tự nhập lẻ ngày được giữ nguyên.\n- 🔍 **Biết chấm xanh còn dùng được đến lúc nào:** Rê chuột vào tháng trong bộ chọn kỳ để thấy giờ hết hạn dùng lại dữ liệu trên máy. Chấm trắng đổi tên thành \"Cần cập nhật\", rê chuột vào chú giải để xem thời hạn theo từng tháng.",
+  "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
+  "revoked_licenses": [],
+  "revoked_devices": [],
+  "announcement": {
+    "enabled": false,
+    "title": "",
+    "message": "",
+    "level": "INFO"
+  }
+}
