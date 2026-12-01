@@ -1,7 +1,7 @@
 {
-  "app_version": "4.8.8",
-  "latest_version": "4.8.8",
-  "release_notes": "- 🔧 **Tháng đang chạy hết báo \"Quét dở\" sau một đêm:** Kỳ chọn sẵn (tháng, quý, 6 tháng, cả năm) mà còn dừng ở ngày hôm trước thì khi bấm Đồng bộ, Đến ngày tự chuyển sang hôm nay (hoặc ngày cuối kỳ nếu kỳ đã hết). Kỳ bạn tự nhập lẻ ngày được giữ nguyên.\n- 🔍 **Biết chấm xanh còn dùng được đến lúc nào:** Rê chuột vào tháng trong bộ chọn kỳ để thấy giờ hết hạn dùng lại dữ liệu trên máy. Chấm trắng đổi tên thành \"Cần cập nhật\", rê chuột vào chú giải để xem thời hạn theo từng tháng.",
+  "app_version": "4.8.10",
+  "latest_version": "4.8.10",
+  "release_notes": "- 🛡️ **Tra cứu vẫn chạy khi Cổng Thuế đòi captcha:** Khi Cổng Thuế bắt nhập mã lúc tra cứu hoặc xuất Excel hóa đơn mua vào, bán ra, app tự đọc mã và gửi lại. Không đọc được thì hỏi bạn qua hộp nhập captcha, thay vì báo lỗi khó hiểu.\n- 🔧 **Bảng kê chi tiết báo rõ vì sao còn hóa đơn thiếu:** Khi Cổng Thuế không phản hồi nhiều lần và app tạm dừng tải chi tiết, thông báo ghi đúng lý do kèm giờ tải lại được. Nút \"Tải lại HĐ thiếu\" chờ tới giờ đó mới bấm được, và dòng thiếu chi tiết trong Excel hướng dẫn xuất lại Bảng kê chi tiết cùng kỳ.\n- 🔍 **Số hóa đơn thiếu chi tiết tách theo công ty:** Thông báo sau \"Xuất ngay\" chia rõ số hóa đơn của công ty đang đăng nhập (bấm \"Tải chi tiết còn thiếu\" là tải được) và số của các công ty khác (cần đăng nhập từng công ty). Nút ghi kèm số hóa đơn sẽ tải, sau khi tải app đếm lại đúng cho mọi công ty.\n- 🔧 **Không còn mất tháng thành lập khi thêm MST mới:** Tháng thành lập chọn lúc thêm doanh nghiệp được lưu ngay cùng MST, kể cả khi lần đăng nhập Cổng Thuế đầu tiên không thành công. Mở \"Đổi tên gợi nhớ\" sẽ thấy đúng tháng đã chọn.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
