@@ -1,0 +1,14 @@
+{
+  "app_version": "4.9.1",
+  "latest_version": "4.9.1",
+  "release_notes": "- 📄 **Tải PDF gốc Thái Sơn đúng form tra cứu:** App điền mã tra cứu vào đúng ô \"Mã nhận HĐ\" và bấm đúng nút tra cứu trên cổng Thái Sơn, thay vì điền nhầm vào ô captcha rồi chờ đến hết giờ. Captcha chữ của Thái Sơn cần khóa Gemini trong Cài đặt để tự đọc; chưa có khóa thì dùng Trợ lý tra cứu và tự gõ captcha.\n- 📄 **Tải PDF gốc Viettel S-Invoice bằng lời gọi trực tiếp:** App lấy PDF ngay từ cổng Viettel bằng MST bên bán và mã số bí mật, không cần mở trang hay nhập captcha. Nếu cách này không lấy được, app vẫn thử cách cũ như trước.\n- 🛡️ **Không còn điền nhầm mã tra cứu vào ô captcha:** Ở mọi cổng nhà cung cấp, ô nhập captcha không bao giờ bị điền mã tra cứu, cả khi tải tự động lẫn khi dùng Trợ lý tra cứu.",
+  "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
+  "revoked_licenses": [],
+  "revoked_devices": [],
+  "announcement": {
+    "enabled": false,
+    "title": "",
+    "message": "",
+    "level": "INFO"
+  }
+}
