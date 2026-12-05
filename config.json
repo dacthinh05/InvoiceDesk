@@ -1,7 +1,7 @@
 {
-  "app_version": "4.9.2",
-  "latest_version": "4.9.2",
-  "release_notes": "- 🔍 **Captcha cổng E-invoicenet (Thái Sơn) luôn hiển thị:** Khi tra cứu trên cổng riêng của người bán dùng Thái Sơn (<tên>.einvoice.com.vn), ảnh mã kiểm tra không còn bị thay bằng ô đen ngay lần mở đầu.\n- 🔧 **Hết báo \"Mã bảo mật không đúng\" lặp lại:** App không còn ghi nhầm vào ô ẩn của cổng khi tự điền captcha. Nếu tự giải vẫn sai, app dừng sau 3 lần, báo rõ \"Đã dừng tự giải Captcha\" và để bạn tự nhập mà không ghi đè.\n- 🎯 **Chú thích nút lọc loại hóa đơn dễ đọc hơn:** Bỏ mã kỹ thuật khỏi chú thích các nút Có mã CQT, Không mã và Máy tính tiền.",
+  "app_version": "4.9.3",
+  "latest_version": "4.9.3",
+  "release_notes": "- 🎯 **Linh vật mới dạng robot 3D:** Thay linh vật cũ bằng robot máy tính 3D với 8 tư thế (chào, vẫy tay, suy nghĩ, cảnh báo, chúc mừng, tra cứu, soát hóa đơn, khen); mỗi nhân vật trợ lý có màu riêng.\n- 🎯 **Linh vật cử động như thật:** Robot Tính Tính vẫy tay, chống cằm suy nghĩ, cầm kính lúp tra cứu, ghi chép hóa đơn ở mọi tư thế. Máy bật chế độ giảm chuyển động thì hiện ảnh tĩnh như cũ; hoạt ảnh tự dừng khi thu nhỏ cửa sổ để tiết kiệm máy.\n- 📄 **Ghi rõ phạm vi Xuất ngay cho AI:** Mục Gửi cho trợ lý AI nói rõ app ghi cả hóa đơn mua vào và bán ra đã quét, dù bạn đang xem màn hình nào.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
