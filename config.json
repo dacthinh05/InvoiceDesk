@@ -1,7 +1,7 @@
 {
-  "app_version": "4.9.3",
-  "latest_version": "4.9.3",
-  "release_notes": "- 🎯 **Linh vật mới dạng robot 3D:** Thay linh vật cũ bằng robot máy tính 3D với 8 tư thế (chào, vẫy tay, suy nghĩ, cảnh báo, chúc mừng, tra cứu, soát hóa đơn, khen); mỗi nhân vật trợ lý có màu riêng.\n- 🎯 **Linh vật cử động như thật:** Robot Tính Tính vẫy tay, chống cằm suy nghĩ, cầm kính lúp tra cứu, ghi chép hóa đơn ở mọi tư thế. Máy bật chế độ giảm chuyển động thì hiện ảnh tĩnh như cũ; hoạt ảnh tự dừng khi thu nhỏ cửa sổ để tiết kiệm máy.\n- 📄 **Ghi rõ phạm vi Xuất ngay cho AI:** Mục Gửi cho trợ lý AI nói rõ app ghi cả hóa đơn mua vào và bán ra đã quét, dù bạn đang xem màn hình nào.",
+  "app_version": "4.9.4",
+  "latest_version": "4.9.4",
+  "release_notes": "- 🎯 **Chọn nhiều tháng dễ hơn, có nút Áp dụng:** Nhấn tháng bắt đầu rồi tháng kết thúc để chọn cả khoảng, không cần giữ Ctrl; kỳ chỉ đổi khi bấm Áp dụng (hoặc Enter). Nhấn đúp một tháng để chọn ngay tháng đó.\n- 🎯 **Trượt tay không mất lựa chọn:** Đang chọn dở nhiều tháng mà lỡ bấm ra ngoài thì bảng chọn kỳ vẫn mở, giữ nguyên các tháng đã chọn. Esc để bỏ lựa chọn.\n- 🔧 **Giữ Ctrl chọn tháng hoạt động đúng:** Đang ở kỳ 6T cuối, Quý hay Cả năm mà giữ Ctrl nhấn một tháng thì nay chọn được tháng đó, không còn đứng yên.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
