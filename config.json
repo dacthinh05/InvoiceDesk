@@ -1,7 +1,7 @@
 {
-  "app_version": "4.9.4",
-  "latest_version": "4.9.4",
-  "release_notes": "- 🎯 **Chọn nhiều tháng dễ hơn, có nút Áp dụng:** Nhấn tháng bắt đầu rồi tháng kết thúc để chọn cả khoảng, không cần giữ Ctrl; kỳ chỉ đổi khi bấm Áp dụng (hoặc Enter). Nhấn đúp một tháng để chọn ngay tháng đó.\n- 🎯 **Trượt tay không mất lựa chọn:** Đang chọn dở nhiều tháng mà lỡ bấm ra ngoài thì bảng chọn kỳ vẫn mở, giữ nguyên các tháng đã chọn. Esc để bỏ lựa chọn.\n- 🔧 **Giữ Ctrl chọn tháng hoạt động đúng:** Đang ở kỳ 6T cuối, Quý hay Cả năm mà giữ Ctrl nhấn một tháng thì nay chọn được tháng đó, không còn đứng yên.",
+  "app_version": "4.9.5",
+  "latest_version": "4.9.5",
+  "release_notes": "- 🎯 **Dấu tháng, quý không còn lúc sáng lúc tối:** Trong bảng chọn kỳ, tháng và quý đã có dữ liệu trên máy nay luôn hiện màu xanh. Chấm tròn là còn mới, ô vuông là nên bấm Đồng bộ để cập nhật.\n- 🔍 **Chú thích rõ hơn:** Rê chuột vào từng tháng hoặc quý để biết dữ liệu đã có trên máy và quét lúc nào.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
