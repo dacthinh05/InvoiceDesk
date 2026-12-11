@@ -1,7 +1,7 @@
 {
-  "app_version": "4.9.5",
-  "latest_version": "4.9.5",
-  "release_notes": "- 🎯 **Dấu tháng, quý không còn lúc sáng lúc tối:** Trong bảng chọn kỳ, tháng và quý đã có dữ liệu trên máy nay luôn hiện màu xanh. Chấm tròn là còn mới, ô vuông là nên bấm Đồng bộ để cập nhật.\n- 🔍 **Chú thích rõ hơn:** Rê chuột vào từng tháng hoặc quý để biết dữ liệu đã có trên máy và quét lúc nào.",
+  "app_version": "4.9.6",
+  "latest_version": "4.9.6",
+  "release_notes": "- 🔧 **Xuất bảng kê chi tiết không còn dừng giữa chừng:** Khi Cổng Thuế chậm hoặc không trả lời, app nghỉ một lúc rồi tự tải tiếp, hóa đơn đang tải dở được tải lại. Không còn bị khóa tới hết ngày chỉ vì Cổng Thuế chậm.\n- 🎯 **Biết app đang chờ gì:** Khi phải chờ, màn hình ghi \"Cổng Thuế đang chậm\" kèm đếm ngược. Nút Dừng khi xuất bảng kê có tác dụng ngay cả lúc đang chờ.\n- ⚡ **Đồng bộ cũng tự quét tiếp:** Tháng đang quét dở lúc Cổng Thuế chậm sẽ được quét lại, không phải bấm lại từ đầu.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
