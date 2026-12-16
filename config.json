@@ -1,0 +1,14 @@
+{
+  "app_version": "5.0.0",
+  "latest_version": "5.0.0",
+  "release_notes": "- 🛡️ **Giảm 75–85% lượt truy vấn Cổng Thuế ở chiều Mua vào:** Mặc định chỉ đồng bộ hóa đơn thông thường (Có mã + Không mã), tách phần Máy tính tiền sang quét theo nhu cầu và giãn nhịp 5,5–6,5 giây theo ngưỡng mới của Cổng Thuế.\n- ⚡ **Chế độ Nạp Bảng kê 1 lượt/tháng:** Cho phép nạp toàn bộ danh sách hóa đơn tổng hợp của cả tháng chỉ qua 1 tệp Bảng kê Excel từ Cổng Thuế thay vì lật từng trang 50 hóa đơn, tự động bảo toàn ID gốc và chi tiết dòng hàng đã lưu.\n- 🔍 **Quét HĐ mới gối đầu an toàn theo giờ Việt Nam:** Tự động quét gối đầu 1 ngày từ hóa đơn mới nhất trong kỳ để không bỏ sót hóa đơn phát sinh cùng ngày hoặc hóa đơn về muộn, giữ nguyên rà soát rủi ro nhà cung cấp.\n- ⚙️ **Tự động thử lại khi gián đoạn và tách chuẩn tháng 31 ngày:** Tự đếm ngược chạy lại khi hết thời gian chờ Cổng Thuế (5 phút / 30 phút) và tách sẵn các tháng 31 ngày sau tháng ngắn hơn để không tốn oan truy vấn đầu tiên.",
+  "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
+  "revoked_licenses": [],
+  "revoked_devices": [],
+  "announcement": {
+    "enabled": false,
+    "title": "",
+    "message": "",
+    "level": "INFO"
+  }
+}
