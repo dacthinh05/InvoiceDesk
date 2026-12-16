@@ -1,0 +1,14 @@
+{
+  "app_version": "5.0.1",
+  "latest_version": "5.0.1",
+  "release_notes": "- 🔧 **Sửa lỗi kẹt trạng thái \"Đang quét\" sau khi Nạp Bảng kê:** Thanh trạng thái dưới đáy chuyển ngay sang hoàn tất khi nạp Bảng kê xong, đồng bộ chính xác với Nhật ký hoạt động.\n- ⚡ **Tăng tốc Nạp Bảng kê và tự lưu bộ nhớ máy:** Bỏ qua các tháng trước mốc thành lập doanh nghiệp khi nạp Bảng kê Excel và tự lưu kết quả từng tháng vào bộ nhớ máy để lần sau mở lại dùng ngay.\n- 🎯 **Ràng buộc chọn kỳ \"Cả năm / 6T / Quý\" theo Tháng thành lập DN:** Khi bấm Cả năm, 6 tháng hoặc Quý, ngày bắt đầu tự động kẹp đúng từ tháng thành lập doanh nghiệp thay vì 01/01.\n- 🛡️ **Nâng cấp nhận diện captcha Cổng Thuế 62 ký tự offline:** Bổ sung đầy đủ bảng ký tự chữ và số sinh từ svg-captcha kèm chẩn đoán sớm khi Cổng Thuế thay đổi mẫu captcha.",
+  "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
+  "revoked_licenses": [],
+  "revoked_devices": [],
+  "announcement": {
+    "enabled": false,
+    "title": "",
+    "message": "",
+    "level": "INFO"
+  }
+}
