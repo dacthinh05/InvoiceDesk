@@ -1,7 +1,7 @@
 {
-  "app_version": "5.0.3",
-  "latest_version": "5.0.3",
-  "release_notes": "- 📄 **Xuất ngay cho trợ lý AI ghi mọi tháng đã lưu:** Một lần bấm ghi hóa đơn mua vào và bán ra của mọi năm đã quét trên máy, cho mọi công ty, không cần mở từng năm rồi đồng bộ lại. Mỗi tháng lấy dữ liệu đầy đủ nhất đang có.\n- 🔍 **Tổng hợp GTGT theo năm cho trợ lý AI:** Mỗi năm có một file tổng hợp thuế GTGT, luôn gồm kỳ quét gần nhất và ghi rõ các tháng đã có dữ liệu.\n- ⚡ **Nút Sync chi tiết cạnh Đồng bộ:** Tải chi tiết dòng hàng cho kỳ vừa đồng bộ chỉ với một lần bấm. Mỗi lần tối đa 1.000 hóa đơn để Cổng Thuế không khóa tạm; bấm lại để tải tiếp.\n- 🛡️ **Tải chi tiết còn thiếu cho mọi tháng đã lưu:** Nút trong mục Gửi cho trợ lý AI tải chi tiết cho mọi tháng đã lưu của công ty đang đăng nhập, hóa đơn mới nhất trước.",
+  "app_version": "5.0.4",
+  "latest_version": "5.0.4",
+  "release_notes": "- 📄 **Tải PDF gốc hóa đơn MISA meInvoice nhanh hơn:** Hóa đơn của MISA meInvoice được tải bản PDF gốc thẳng từ cổng tra cứu của MISA theo mã trong XML, không cần mở trang tra cứu. Nếu không tải được, phần mềm vẫn thử cách cũ.\n- 🎯 **Chọn ngày trên lịch ghi đúng ngày:** Bấm chọn ngày trên lịch ở ô Từ ngày, Đến ngày giờ ghi đúng ngày vừa chọn, và mỗi lúc chỉ mở một lịch.\n- 🎯 **Giải thích chấm tròn và ô vuông xanh trong bộ chọn kỳ:** Ngay dưới chú giải có dòng ghi rõ sau bao lâu chấm tròn đổi thành ô vuông. Dữ liệu vẫn nằm trên máy, chỉ là lần Đồng bộ sau sẽ hỏi lại Cổng Thuế.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
