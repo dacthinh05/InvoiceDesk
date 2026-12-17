@@ -1,7 +1,7 @@
 {
-  "app_version": "5.0.2",
-  "latest_version": "5.0.2",
-  "release_notes": "- 🛡️ **Không còn lẫn hóa đơn giữa các công ty khi đổi công ty lúc đang quét:** Chuyển sang công ty khác thì lượt quét của công ty trước dừng ngay, kết quả của nó không còn hiện vào bảng hay lưu vào dữ liệu của công ty mới.\n- 🔍 **Tự dọn dữ liệu đã bị lẫn:** Bản lưu của mỗi MST chỉ giữ hóa đơn của chính MST đó; tháng nào trong bộ nhớ máy đã lẫn hóa đơn công ty khác sẽ được tải lại từ Cổng Thuế ở lần quét sau.",
+  "app_version": "5.0.3",
+  "latest_version": "5.0.3",
+  "release_notes": "- 📄 **Xuất ngay cho trợ lý AI ghi mọi tháng đã lưu:** Một lần bấm ghi hóa đơn mua vào và bán ra của mọi năm đã quét trên máy, cho mọi công ty, không cần mở từng năm rồi đồng bộ lại. Mỗi tháng lấy dữ liệu đầy đủ nhất đang có.\n- 🔍 **Tổng hợp GTGT theo năm cho trợ lý AI:** Mỗi năm có một file tổng hợp thuế GTGT, luôn gồm kỳ quét gần nhất và ghi rõ các tháng đã có dữ liệu.\n- ⚡ **Nút Sync chi tiết cạnh Đồng bộ:** Tải chi tiết dòng hàng cho kỳ vừa đồng bộ chỉ với một lần bấm. Mỗi lần tối đa 1.000 hóa đơn để Cổng Thuế không khóa tạm; bấm lại để tải tiếp.\n- 🛡️ **Tải chi tiết còn thiếu cho mọi tháng đã lưu:** Nút trong mục Gửi cho trợ lý AI tải chi tiết cho mọi tháng đã lưu của công ty đang đăng nhập, hóa đơn mới nhất trước.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
