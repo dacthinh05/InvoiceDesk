@@ -1,7 +1,7 @@
 {
-  "app_version": "5.0.4",
-  "latest_version": "5.0.4",
-  "release_notes": "- 📄 **Tải PDF gốc hóa đơn MISA meInvoice nhanh hơn:** Hóa đơn của MISA meInvoice được tải bản PDF gốc thẳng từ cổng tra cứu của MISA theo mã trong XML, không cần mở trang tra cứu. Nếu không tải được, phần mềm vẫn thử cách cũ.\n- 🎯 **Chọn ngày trên lịch ghi đúng ngày:** Bấm chọn ngày trên lịch ở ô Từ ngày, Đến ngày giờ ghi đúng ngày vừa chọn, và mỗi lúc chỉ mở một lịch.\n- 🎯 **Giải thích chấm tròn và ô vuông xanh trong bộ chọn kỳ:** Ngay dưới chú giải có dòng ghi rõ sau bao lâu chấm tròn đổi thành ô vuông. Dữ liệu vẫn nằm trên máy, chỉ là lần Đồng bộ sau sẽ hỏi lại Cổng Thuế.",
+  "app_version": "5.0.5",
+  "latest_version": "5.0.5",
+  "release_notes": "- 🛡️ **Chặn quyền cho trang tra cứu lạ:** Trang tra cứu của người bán mở khi tải PDF gốc không còn xin được micro, camera, vị trí hay mở ứng dụng khác trên máy, và không được chuyển sang địa chỉ trong mạng nội bộ.\n- 🛡️ **Mở tệp an toàn hơn:** Nút mở tệp chỉ mở hóa đơn, bảng kê và thư mục, không bao giờ chạy tệp chương trình. Thư mục mạng chỉ được mở khi nằm trong thư mục làm việc bạn đã chọn.\n- 🛡️ **Kiểm tra bản cập nhật chặt hơn:** Bản cập nhật chỉ được cài khi tải từ GitHub và khớp mã kiểm tra SHA-256 GitHub công bố.\n- 📄 **Đọc XML hóa đơn:** Nâng thư viện đọc XML lên bản vá mới; kết quả đọc hóa đơn không đổi.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
