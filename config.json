@@ -1,7 +1,7 @@
 {
-  "app_version": "5.0.5",
-  "latest_version": "5.0.5",
-  "release_notes": "- 🛡️ **Chặn quyền cho trang tra cứu lạ:** Trang tra cứu của người bán mở khi tải PDF gốc không còn xin được micro, camera, vị trí hay mở ứng dụng khác trên máy, và không được chuyển sang địa chỉ trong mạng nội bộ.\n- 🛡️ **Mở tệp an toàn hơn:** Nút mở tệp chỉ mở hóa đơn, bảng kê và thư mục, không bao giờ chạy tệp chương trình. Thư mục mạng chỉ được mở khi nằm trong thư mục làm việc bạn đã chọn.\n- 🛡️ **Kiểm tra bản cập nhật chặt hơn:** Bản cập nhật chỉ được cài khi tải từ GitHub và khớp mã kiểm tra SHA-256 GitHub công bố.\n- 📄 **Đọc XML hóa đơn:** Nâng thư viện đọc XML lên bản vá mới; kết quả đọc hóa đơn không đổi.",
+  "app_version": "5.0.6",
+  "latest_version": "5.0.6",
+  "release_notes": "- ⚡ **Đăng nhập một lần bấm:** Mỗi công ty đã lưu có nút Đăng nhập ngay trên dòng, mở thẳng Cổng Thuế với MST và mật khẩu điền sẵn. Có thể gõ tên công ty rồi nhấn Enter.\n- 🎯 **Danh sách công ty rộng hơn:** Hộp đăng nhập dành chỗ cho danh sách, nhìn được khoảng 9 công ty cùng lúc thay vì 4. MST hiện ngay dưới tên để phân biệt các chi nhánh trùng tên.\n- ⚙️ **Thêm công ty và đổi mật khẩu ở màn hình riêng:** Bấm Thêm công ty, hoặc biểu tượng bút chì trên từng dòng để đổi mật khẩu đã lưu.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
