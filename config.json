@@ -1,7 +1,7 @@
 {
-  "app_version": "5.0.6",
-  "latest_version": "5.0.6",
-  "release_notes": "- ⚡ **Đăng nhập một lần bấm:** Mỗi công ty đã lưu có nút Đăng nhập ngay trên dòng, mở thẳng Cổng Thuế với MST và mật khẩu điền sẵn. Có thể gõ tên công ty rồi nhấn Enter.\n- 🎯 **Danh sách công ty rộng hơn:** Hộp đăng nhập dành chỗ cho danh sách, nhìn được khoảng 9 công ty cùng lúc thay vì 4. MST hiện ngay dưới tên để phân biệt các chi nhánh trùng tên.\n- ⚙️ **Thêm công ty và đổi mật khẩu ở màn hình riêng:** Bấm Thêm công ty, hoặc biểu tượng bút chì trên từng dòng để đổi mật khẩu đã lưu.",
+  "app_version": "5.0.7",
+  "latest_version": "5.0.7",
+  "release_notes": "- ⚡ **Tháng đã quét xong giữ màu xanh:** Tháng được quét khi đã kết thúc từ 5 ngày trở lên sẽ xanh luôn, không phải đồng bộ lại mỗi lần mở app. Cần cập nhật hóa đơn bị điều chỉnh, hủy thì bấm Quét lại toàn kỳ.\n- ⚙️ **Bỏ qua hóa đơn máy tính tiền theo từng công ty:** Bật trong phần sửa thông tin công ty để đồng bộ nhanh hơn khi công ty không có loại hóa đơn này.\n- 🛡️ **Kiểm tra thông tin người mua:** Tự động phát hiện sai MST, tên hoặc địa chỉ người mua trên hóa đơn mua vào ngay trong chi tiết hóa đơn; hỗ trợ chuẩn hóa viết tắt hành chính và danh sách tên/địa chỉ chấp nhận.\n- 🔍 **Đối chiếu ngày hạch toán và chứng từ gốc:** Bổ sung cảnh báo hóa đơn hạch toán trước ngày ký/lập hoặc ký lệch kỳ trong kết quả đối chiếu, kèm bộ lọc Lệch ngày và khung tóm tắt chứng từ gốc (XML/PDF).",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
