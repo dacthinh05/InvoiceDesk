@@ -1,7 +1,7 @@
 {
-  "app_version": "5.0.7",
-  "latest_version": "5.0.7",
-  "release_notes": "- ⚡ **Tháng đã quét xong giữ màu xanh:** Tháng được quét khi đã kết thúc từ 5 ngày trở lên sẽ xanh luôn, không phải đồng bộ lại mỗi lần mở app. Cần cập nhật hóa đơn bị điều chỉnh, hủy thì bấm Quét lại toàn kỳ.\n- ⚙️ **Bỏ qua hóa đơn máy tính tiền theo từng công ty:** Bật trong phần sửa thông tin công ty để đồng bộ nhanh hơn khi công ty không có loại hóa đơn này.\n- 🛡️ **Kiểm tra thông tin người mua:** Tự động phát hiện sai MST, tên hoặc địa chỉ người mua trên hóa đơn mua vào ngay trong chi tiết hóa đơn; hỗ trợ chuẩn hóa viết tắt hành chính và danh sách tên/địa chỉ chấp nhận.\n- 🔍 **Đối chiếu ngày hạch toán và chứng từ gốc:** Bổ sung cảnh báo hóa đơn hạch toán trước ngày ký/lập hoặc ký lệch kỳ trong kết quả đối chiếu, kèm bộ lọc Lệch ngày và khung tóm tắt chứng từ gốc (XML/PDF).",
+  "app_version": "5.0.8",
+  "latest_version": "5.0.8",
+  "release_notes": "- 🛡️ **Cảnh báo phải thanh toán không dùng tiền mặt:** Bảng kê chi tiết mua vào và tệp JSON có thêm tổng tiền các hóa đơn cùng ngày, cùng người bán, kèm cờ khi tới ngưỡng bắt buộc chuyển khoản (5 triệu đồng gồm thuế, từ 01/07/2025).\n- ⚙️ **Loại hóa đơn theo người bán và tháng:** Dùng khi đã trả tiền mặt, không đủ điều kiện khấu trừ. Mở ở mũi tên cạnh nút Xuất Excel. App chỉ tích sẵn gợi ý, kế toán quyết định và có thể hoàn tác.\n- 🔍 **Thêm cột truy vết chứng từ gốc:** Bảng kê chi tiết có mã cơ quan thuế, ngày người bán ký, ngày cơ quan thuế ký, hình thức thanh toán và thông tin tra cứu hóa đơn.\n- 📄 **Theo dõi hóa đơn điều chỉnh khác kỳ:** File Tổng hợp thuế GTGT có thêm sheet liệt kê hóa đơn điều chỉnh, thay thế có hóa đơn gốc ở tháng khác.\n- 🔧 **Sửa cảnh báo Ký trễ, Lệch kỳ:** Đọc được ngày ký trên hóa đơn tải từ Cổng Thuế, trước đây luôn báo Chưa có ngày ký.\n- 🔧 **Sửa tệp tổng hợp GTGT cho trợ lý bị thiếu tháng:** Lần quét mới không còn ghi đè tệp đầy đủ hơn. Bấm Xuất ngay một lần để ghi lại tệp cũ.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
