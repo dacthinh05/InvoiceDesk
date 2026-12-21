@@ -1,7 +1,7 @@
 {
-  "app_version": "5.0.8",
-  "latest_version": "5.0.8",
-  "release_notes": "- 🛡️ **Cảnh báo phải thanh toán không dùng tiền mặt:** Bảng kê chi tiết mua vào và tệp JSON có thêm tổng tiền các hóa đơn cùng ngày, cùng người bán, kèm cờ khi tới ngưỡng bắt buộc chuyển khoản (5 triệu đồng gồm thuế, từ 01/07/2025).\n- ⚙️ **Loại hóa đơn theo người bán và tháng:** Dùng khi đã trả tiền mặt, không đủ điều kiện khấu trừ. Mở ở mũi tên cạnh nút Xuất Excel. App chỉ tích sẵn gợi ý, kế toán quyết định và có thể hoàn tác.\n- 🔍 **Thêm cột truy vết chứng từ gốc:** Bảng kê chi tiết có mã cơ quan thuế, ngày người bán ký, ngày cơ quan thuế ký, hình thức thanh toán và thông tin tra cứu hóa đơn.\n- 📄 **Theo dõi hóa đơn điều chỉnh khác kỳ:** File Tổng hợp thuế GTGT có thêm sheet liệt kê hóa đơn điều chỉnh, thay thế có hóa đơn gốc ở tháng khác.\n- 🔧 **Sửa cảnh báo Ký trễ, Lệch kỳ:** Đọc được ngày ký trên hóa đơn tải từ Cổng Thuế, trước đây luôn báo Chưa có ngày ký.\n- 🔧 **Sửa tệp tổng hợp GTGT cho trợ lý bị thiếu tháng:** Lần quét mới không còn ghi đè tệp đầy đủ hơn. Bấm Xuất ngay một lần để ghi lại tệp cũ.",
+  "app_version": "5.0.9",
+  "latest_version": "5.0.9",
+  "release_notes": "- 📄 **Kết quả thuế GTGT trên tờ khai Excel:** Sheet ToKhaiGTGT trong file Tổng hợp thuế GTGT có thêm chỉ tiêu [25] thuế được khấu trừ, [36] thuế phát sinh trong kỳ và dòng kết quả [40] phải nộp hoặc [43] còn được khấu trừ. Chưa trừ số kỳ trước [22] và các điều chỉnh [37], [38], [39a], [42].",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
