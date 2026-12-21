@@ -1,7 +1,7 @@
 {
-  "app_version": "5.0.9",
-  "latest_version": "5.0.9",
-  "release_notes": "- 📄 **Kết quả thuế GTGT trên tờ khai Excel:** Sheet ToKhaiGTGT trong file Tổng hợp thuế GTGT có thêm chỉ tiêu [25] thuế được khấu trừ, [36] thuế phát sinh trong kỳ và dòng kết quả [40] phải nộp hoặc [43] còn được khấu trừ. Chưa trừ số kỳ trước [22] và các điều chỉnh [37], [38], [39a], [42].",
+  "app_version": "5.1.0",
+  "latest_version": "5.1.0",
+  "release_notes": "- 🎯 **Hiện đủ ngày quét trên màn hình laptop nhỏ:** Laptop 14 inch để phóng to 125% không còn thấy dòng trạng thái màu xanh bị cắt còn \"Đ.\". Ngày quét luôn hiện đủ, rê chuột vào để xem chi tiết.\n- 🔧 **Sửa số đếm trên nút lọc:** Số trên các nút Mua vào, Bán ra, HĐ thông thường, Bán nội địa, Xuất khẩu, Máy tính tiền không còn tính hóa đơn đang bị ẩn (Lỗi CQT, PXK nội bộ, 0đ), nên khớp với số hóa đơn trong bảng.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
