@@ -1,7 +1,7 @@
 {
-  "app_version": "5.1.0",
-  "latest_version": "5.1.0",
-  "release_notes": "- 🎯 **Hiện đủ ngày quét trên màn hình laptop nhỏ:** Laptop 14 inch để phóng to 125% không còn thấy dòng trạng thái màu xanh bị cắt còn \"Đ.\". Ngày quét luôn hiện đủ, rê chuột vào để xem chi tiết.\n- 🔧 **Sửa số đếm trên nút lọc:** Số trên các nút Mua vào, Bán ra, HĐ thông thường, Bán nội địa, Xuất khẩu, Máy tính tiền không còn tính hóa đơn đang bị ẩn (Lỗi CQT, PXK nội bộ, 0đ), nên khớp với số hóa đơn trong bảng.",
+  "app_version": "5.1.1",
+  "latest_version": "5.1.1",
+  "release_notes": "- 📄 **Bảng kê Excel gọn cột hơn cho hạch toán:** Bỏ các cột trùng tên, MST, địa chỉ của chính công ty (chỉ khi mọi hóa đơn ghi đúng MST công ty), bỏ cột mã API. Cột chiết khấu, phí, ngoại tệ, tỷ giá, thuế vãng lai chỉ hiện khi kỳ có số liệu. Sheet Tổng hợp gộp cột quan hệ hóa đơn và cột cảnh báo liên kết. Lưu ý: vị trí cột nay thay đổi theo từng kỳ, nếu mẫu nhập phần mềm kế toán hoặc công thức VLOOKUP trỏ theo chữ cái cột (cột Q, cột S…) thì cần dò lại theo tên cột.\n- 📄 **Tô màu từng nhóm cột loại hóa đơn:** Trong bảng kê Mua vào, nhóm Ghi \"Loại\", Khai thuế, Không khai thuế và Kiểm tra có màu riêng, dễ phân biệt hơn.\n- 🎯 **Nút Xuất Excel không còn bị đẩy ra ngoài màn hình:** Trên laptop 14 inch phóng to 125% và các màn nhỏ hơn, dòng trạng thái quét rút ngắn (ví dụ \"Quét 21/12\") để nhường chỗ, nút Xuất Excel luôn nằm trong khung.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
