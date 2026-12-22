@@ -1,7 +1,7 @@
 {
-  "app_version": "5.1.2",
-  "latest_version": "5.1.2",
-  "release_notes": "- 🛡️ **Loại hóa đơn trả tiền mặt của mọi người bán trong một bảng:** Bấm mũi tên cạnh nút Xuất Excel, chọn Loại theo người bán và tháng. Bảng hiện sẵn mọi khoản mua trong tháng tới ngưỡng phải thanh toán không dùng tiền mặt (từ 5 triệu đồng gồm thuế, cộng các hóa đơn cùng ngày của cùng người bán). Tích các khoản đã trả tiền mặt rồi loại một lần, hóa đơn bị loại không vào tờ khai 01/GTGT. App không tích sẵn vì không biết khoản nào đã chuyển khoản, kế toán quyết định và bỏ dấu được.",
+  "app_version": "5.1.3",
+  "latest_version": "5.1.3",
+  "release_notes": "- ⚡ **Tự quét chi tiết hóa đơn sau khi đồng bộ:** App tải tiếp chi tiết dòng hàng ở chế độ ngầm, bạn vẫn làm việc bình thường và đỡ phải chờ khi xuất bảng kê chi tiết. Mỗi công ty tự quét tối đa 300 hóa đơn mỗi ngày để hạn chế bị Cổng Thuế chặn, cần nhiều hơn thì app hỏi trước. Đổi giữa Hỏi, Tự quét và Tắt trong menu Giao diện và cài đặt.\n- 🎯 **Biết còn thiếu bao nhiêu chi tiết:** Thanh trạng thái ghi ví dụ \"Có chi tiết 32/34\", nút Sync chi tiết ghi số hóa đơn còn thiếu và chỉ tải phần thiếu.\n- 🛡️ **Hỏi lại khi tắt app lúc đang quét:** Nếu vẫn thoát, phần chi tiết đã quét được giữ lại.\n- 🔧 **Quét HĐ mới không còn làm mất hóa đơn khi đổi tab:** Bảng giữ đủ hóa đơn sau khi quét, hiện cả giờ Đồng bộ đủ và giờ Quét HĐ mới, báo đúng tình trạng phần máy tính tiền. Mỗi lần bấm đều hỏi lại Cổng Thuế nên có thể phải giải captcha.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
