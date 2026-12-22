@@ -1,7 +1,7 @@
 {
-  "app_version": "5.1.3",
-  "latest_version": "5.1.3",
-  "release_notes": "- ⚡ **Tự quét chi tiết hóa đơn sau khi đồng bộ:** App tải tiếp chi tiết dòng hàng ở chế độ ngầm, bạn vẫn làm việc bình thường và đỡ phải chờ khi xuất bảng kê chi tiết. Mỗi công ty tự quét tối đa 300 hóa đơn mỗi ngày để hạn chế bị Cổng Thuế chặn, cần nhiều hơn thì app hỏi trước. Đổi giữa Hỏi, Tự quét và Tắt trong menu Giao diện và cài đặt.\n- 🎯 **Biết còn thiếu bao nhiêu chi tiết:** Thanh trạng thái ghi ví dụ \"Có chi tiết 32/34\", nút Sync chi tiết ghi số hóa đơn còn thiếu và chỉ tải phần thiếu.\n- 🛡️ **Hỏi lại khi tắt app lúc đang quét:** Nếu vẫn thoát, phần chi tiết đã quét được giữ lại.\n- 🔧 **Quét HĐ mới không còn làm mất hóa đơn khi đổi tab:** Bảng giữ đủ hóa đơn sau khi quét, hiện cả giờ Đồng bộ đủ và giờ Quét HĐ mới, báo đúng tình trạng phần máy tính tiền. Mỗi lần bấm đều hỏi lại Cổng Thuế nên có thể phải giải captcha.",
+  "app_version": "5.1.4",
+  "latest_version": "5.1.4",
+  "release_notes": "- 🔧 **Đổi sang tháng chưa quét không còn hiện hóa đơn của tháng cũ:** Trước đây mở lại app rồi chọn tháng khác, bảng có thể vẫn giữ hóa đơn của tháng trước đó. Nay tháng chưa quét thì bảng trống, quay lại tháng cũ thì hóa đơn hiện lại đủ.\n- ⚡ **Bảng hóa đơn cuộn, chọn dòng và tìm kiếm nhanh hơn:** Với công ty có hàng nghìn hóa đơn, bảng phản hồi nhanh hơn khi cuộn, tích chọn và gõ tìm kiếm.\n- 🎯 **Dòng gọn hơn, xem được nhiều hóa đơn hơn trên một màn hình:** Bấm vào hóa đơn liên quan ở xa thì bảng nhảy thẳng tới dòng đó.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
