@@ -1,7 +1,7 @@
 {
-  "app_version": "5.1.4",
-  "latest_version": "5.1.4",
-  "release_notes": "- 🔧 **Đổi sang tháng chưa quét không còn hiện hóa đơn của tháng cũ:** Trước đây mở lại app rồi chọn tháng khác, bảng có thể vẫn giữ hóa đơn của tháng trước đó. Nay tháng chưa quét thì bảng trống, quay lại tháng cũ thì hóa đơn hiện lại đủ.\n- ⚡ **Bảng hóa đơn cuộn, chọn dòng và tìm kiếm nhanh hơn:** Với công ty có hàng nghìn hóa đơn, bảng phản hồi nhanh hơn khi cuộn, tích chọn và gõ tìm kiếm.\n- 🎯 **Dòng gọn hơn, xem được nhiều hóa đơn hơn trên một màn hình:** Bấm vào hóa đơn liên quan ở xa thì bảng nhảy thẳng tới dòng đó.",
+  "app_version": "5.1.5",
+  "latest_version": "5.1.5",
+  "release_notes": "- 🔧 **Tổng hợp GTGT không còn cộng lẫn hai tháng:** Đổi kỳ thì cả Mua vào và Bán ra cùng cập nhật theo kỳ mới.\n- 🛡️ **Cảnh báo khi số liệu GTGT chưa đủ:** Đầu bảng ghi rõ chiều nào, tháng nào chưa quét hoặc mới quét một phần.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
