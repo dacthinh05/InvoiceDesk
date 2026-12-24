@@ -1,7 +1,7 @@
 {
-  "app_version": "5.1.6",
-  "latest_version": "5.1.6",
-  "release_notes": "- 🔍 **Báo đúng phần hóa đơn còn thiếu:** Khi Cổng Thuế hạn chế truy cập, app ghi rõ tháng nào mới lấy một phần, tháng nào chưa có số liệu, và hỏi lại trước khi xuất.\n- ⚡ **Quét tiếp kỳ dài đang dở:** Bị ngắt giữa chừng hoặc tắt app rồi mở lại sớm thì quét tiếp từ chỗ dừng.\n- ⚙️ **Bảng giá còn gói 1 năm và 2 năm:** Ngừng bán gói Trọn đời cho khách mới. Khách đã mua gói Trọn đời vẫn dùng như cũ.",
+  "app_version": "5.1.7",
+  "latest_version": "5.1.7",
+  "release_notes": "- ⚡ **Mở hóa đơn đã tải là thấy ngay:** Dòng hàng lưu trên máy hiện lên trước, kể cả khi chưa đăng nhập. App vẫn hỏi Cổng Thuế để cập nhật trạng thái.\n- 📄 **Lưu được 100.000 chi tiết hóa đơn:** Trước đây kho trên máy chỉ giữ 20.000, đầy là xóa bớt bản cũ và phải tải lại.\n- 🔧 **Không lẫn chi tiết giữa hai người bán:** Sửa lỗi hai hóa đơn trùng ký hiệu và số của hai người bán có thể nhận nhầm chi tiết của nhau trong danh sách.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
