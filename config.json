@@ -1,7 +1,7 @@
 {
-  "app_version": "5.1.7",
-  "latest_version": "5.1.7",
-  "release_notes": "- ⚡ **Mở hóa đơn đã tải là thấy ngay:** Dòng hàng lưu trên máy hiện lên trước, kể cả khi chưa đăng nhập. App vẫn hỏi Cổng Thuế để cập nhật trạng thái.\n- 📄 **Lưu được 100.000 chi tiết hóa đơn:** Trước đây kho trên máy chỉ giữ 20.000, đầy là xóa bớt bản cũ và phải tải lại.\n- 🔧 **Không lẫn chi tiết giữa hai người bán:** Sửa lỗi hai hóa đơn trùng ký hiệu và số của hai người bán có thể nhận nhầm chi tiết của nhau trong danh sách.",
+  "app_version": "5.1.8",
+  "latest_version": "5.1.8",
+  "release_notes": "- ⚡ **Xuất Bảng kê chi tiết không làm đứng app:** Trong lúc tạo tệp Excel, bạn vẫn dùng app bình thường. Nội dung tệp giữ nguyên như trước.\n- ⚡ **Mở hộp đăng nhập nhanh hơn:** App không đọc lại toàn bộ dữ liệu của mọi công ty mỗi lần mở. Lần đầu sau khi cập nhật vẫn mất thời gian như cũ.\n- ⚡ **Mở hóa đơn và đổi tab Mua vào, Bán ra bớt khựng:** Số hóa đơn thiếu chi tiết được đếm mà không cần đọc lại dữ liệu công ty đang mở.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
