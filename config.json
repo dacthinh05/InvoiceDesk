@@ -1,7 +1,7 @@
 {
-  "app_version": "5.1.8",
-  "latest_version": "5.1.8",
-  "release_notes": "- ⚡ **Xuất Bảng kê chi tiết không làm đứng app:** Trong lúc tạo tệp Excel, bạn vẫn dùng app bình thường. Nội dung tệp giữ nguyên như trước.\n- ⚡ **Mở hộp đăng nhập nhanh hơn:** App không đọc lại toàn bộ dữ liệu của mọi công ty mỗi lần mở. Lần đầu sau khi cập nhật vẫn mất thời gian như cũ.\n- ⚡ **Mở hóa đơn và đổi tab Mua vào, Bán ra bớt khựng:** Số hóa đơn thiếu chi tiết được đếm mà không cần đọc lại dữ liệu công ty đang mở.",
+  "app_version": "5.1.9",
+  "latest_version": "5.1.9",
+  "release_notes": "- 📄 **Chia một MST thành nhiều mã đối tượng:** Tách công nợ khi một khách hàng hoặc nhà cung cấp có nhiều đơn vị con. Mã được ghi vào Bảng kê Excel và file nhập MISA, FAST; số liệu kê khai giữ nguyên.\n- 🎯 **Loại hóa đơn theo ngày:** Hộp loại theo người bán và tháng nay gộp theo ngày, tích một ô là chọn cả ngày.\n- ⚙️ **Xóa MST kèm hóa đơn đã lưu:** Khi xóa một MST, bạn chọn được có xóa luôn hóa đơn của MST đó trên máy hay không.\n- 🔍 **Biết rõ công ty nào còn thiếu chi tiết:** Thông báo ghi tên công ty kèm số hóa đơn, không còn tính MST đã xóa.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
