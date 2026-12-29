@@ -1,7 +1,7 @@
 {
-  "app_version": "5.1.9",
-  "latest_version": "5.1.9",
-  "release_notes": "- 📄 **Chia một MST thành nhiều mã đối tượng:** Tách công nợ khi một khách hàng hoặc nhà cung cấp có nhiều đơn vị con. Mã được ghi vào Bảng kê Excel và file nhập MISA, FAST; số liệu kê khai giữ nguyên.\n- 🎯 **Loại hóa đơn theo ngày:** Hộp loại theo người bán và tháng nay gộp theo ngày, tích một ô là chọn cả ngày.\n- ⚙️ **Xóa MST kèm hóa đơn đã lưu:** Khi xóa một MST, bạn chọn được có xóa luôn hóa đơn của MST đó trên máy hay không.\n- 🔍 **Biết rõ công ty nào còn thiếu chi tiết:** Thông báo ghi tên công ty kèm số hóa đơn, không còn tính MST đã xóa.",
+  "app_version": "5.1.10",
+  "latest_version": "5.1.10",
+  "release_notes": "- 🔧 **Dấu loại kê khai lưu đúng công ty:** Bấm chuyển sang công ty khác rồi đóng hộp đăng nhập, dấu loại và Tổng hợp thuế GTGT vẫn theo công ty đang mở. Nếu trước đây bạn từng làm như vậy, hãy kiểm tra lại các hóa đơn đã loại.",
   "download_url": "https://github.com/dacthinh05/InvoiceDesk/releases/latest",
   "revoked_licenses": [],
   "revoked_devices": [],
